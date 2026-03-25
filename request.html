@@ -1,0 +1,187 @@
+<html>
+
+<head>
+    <title>Request Product</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        #Navigation_Bar {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            height: 80px;
+
+            top: 0;
+            z-index: 1000;
+        }
+
+        #Brand_Logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 800;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        #Navigation_Bar_Links {
+            display: flex;
+
+        }
+
+        .Link {
+            margin-left: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: black;
+            padding: 10px;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .Link:hover {
+            color: #4CAF50;
+        }
+
+        .Link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: #4CAF50;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .Link:hover::after {
+            width: 100%;
+        }
+
+        #Main_Heading {
+            text-align: center;
+            font-size: 45px;
+            font-weight: 600;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        #Box1 {
+            text-align: center;
+            padding: 45px;
+            background-color: white;
+            width: 700px;
+            margin-left: 400px;
+
+        }
+
+        .input1_name {
+            font-weight: bold;
+            margin-left: 50px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .input1 {
+            width: 200px;
+            text-align: center;
+            background-color: #f9f9f9;
+            height: 35px;
+        }
+
+        .input2_name {
+            font-weight: bolder;
+            margin-left: 50px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .input2 {
+            width: 300px;
+            text-align: center;
+            background-color: #f9f9f9;
+            height: 50px;
+        }
+
+        #Submit {
+            margin-top: 50px;
+            padding: 15px;
+            border-radius: 15px;
+            background-color: blue;
+            color: white;
+            width: 120px
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="Navigation_Bar">
+        <div id="Navigation_Bar_Links">
+            <a class="Link"
+                href="http://127.0.0.1:3000/main.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">Home</a>
+            <a class="Link" href="">Our Products</a>
+            <a class="Link" href="http://127.0.0.1:3000/customer.html">Customer Reviews</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/about.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">About Us</a>
+            <a class="Link" href="">Contact Us</a>
+        </div>
+        <a href="" id="Brand_Logo">GreenKart</a>
+
+    </nav>
+
+    <h3 id="Main_Heading">Request Product</h3>
+
+    <div id="Box1">
+        <p>Can’t find what you're looking for? Request your favourite grocery item and we’ll do our best to add it to
+            our inventory!</p>
+        <span class="input1_name">Name:</span>
+        <input type="text" class="input1" placeholder="Enter Your Full Name">
+        <span class="input1_name">Email : </span>
+        <input type="text" class="input1" placeholder="Enter Your Email ID">
+        <br>
+        <br>
+        <span class="input1_name">Phone : </span>
+        <input type="text" class="input1" placeholder="Enter Your Mobile Number">
+        <br>
+        <br>
+        <br>
+        <span class="input2_name"> Product Name :</span>
+        <input class="input2" type="text" placeholder="Enter Product Name">
+        <br>
+        <br>
+
+        <span class="input2_name">Product Category : </span>
+        <input class="input2" type="text" placeholder="e.g Fruits,Vegetables">
+        <br>
+        <br>
+        <br>
+        <span class="input2_name">Product Info : </span>
+        <input class="input2" type="text" placeholder="e.g Brand,short Description">
+        <br>
+        <input id="Submit" type="submit" onclick=SubmitButton()></input>
+
+    </div>
+    <footer class="footer">
+        <p>&copy; 2025 GreenKart. All Rights Reserved.</p>
+    </footer>
+    <script>
+        function SubmitButton() {
+            alert("Your Product Request Have Been Recieved !");
+        }
+    </script>
+</body>
+
+</html>

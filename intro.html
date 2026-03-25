@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Video Page 1</title>
+</head>
+<style>
+    #myVideo{
+        width: 1500px;
+
+    }
+</style>
+<body>
+
+  <!-- Video Player -->
+  <video id="myVideo" autoplay muted >
+    <source src="Images\Intro.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <script>
+    // Get the video element
+    const video = document.getElementById('myVideo');
+
+    // When the video ends, redirect to the second webpage
+    video.addEventListener('ended', function() {
+      window.location.href = "http://127.0.0.1:3000/main.html?serverWindowId=ec6a3130-7cc1-4380-8a00-1d989f4d9d11"; 
+    });
+  </script>
+

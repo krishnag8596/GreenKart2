@@ -1,0 +1,212 @@
+<html>
+
+<head>
+    <title> Customer Reviews</title>
+    <style>
+        body{
+            background-color: #f9f9f9;
+            font-family:sans-serif;
+        }
+        #Navigation_Bar {
+            background-color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            height: 80px;
+
+            top: 0;
+            z-index: 1000;
+        }
+
+        #Brand_Logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 800;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        #Navigation_Bar_Links {
+            display: flex;
+
+        }
+
+        .Link {
+            margin-left: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: black;
+            padding: 10px;
+            position: relative;
+            /* For the underline effect */
+            transition: color 0.3s;
+        }
+
+        .Link:hover {
+            color: #4CAF50;
+        }
+
+        /* Underline animation on hover */
+        .Link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: #4CAF50;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .Link:hover::after {
+            width: 100%;
+        }
+        #Main_Heading{
+            text-align: center;
+            font-size: 55px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+
+        }
+        .Review_Box{
+            padding:45px ;
+            width:550px;
+            border-radius: 45px;
+            margin-left: 80px;
+            background-color: white;
+            box-shadow: 0px 0px 0px 1.5px #42616e;
+        }
+        .Review_Heading{
+            font-size: 25px;
+            text-align: center;
+            color: #2a9d8f;
+        }
+        .Review_Content{
+            color: #42616e;
+            text-align: left;
+            font-size: 18px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .Review_personname{
+            font-weight: bolder;
+            text-align: right;
+            margin-left: 250px;
+            font-size: 18px;
+            color: #4CAF50;
+        }
+        #First_Row{
+            display: flex;
+        }
+        #Second_Row{
+            display: flex;
+            margin-top: 50px;
+        }
+        #Third_Row{
+            display: flex;
+            margin-top: 50px;
+        }
+        #Forth_Row{
+            display: flex;
+            margin-top: 50px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="Navigation_Bar">
+        <div id="Navigation_Bar_Links">
+            <a class="Link" href="http://127.0.0.1:3000/main.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">Home</a>
+            <a class="Link" href="http://127.0.0.1:3000/product.html">Our Products</a>
+            <a class="Link" href="http://127.0.0.1:3000/about.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">About Us</a>
+            <a class="Link" href="http://127.0.0.1:3000/contact.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Contact Us</a>
+            <a class="Link" href="http://127.0.0.1:3000/request.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Request a Product</a>
+        </div>
+        <a href="" id="Brand_Logo">GreenKart</a>
+    </nav>
+
+    
+        <h3 id="Main_Heading">Customer Reviews</h3>
+<div id="First_Row">
+    <div class="Review_Box">
+        <h3 class="Review_Heading">A Total Game-Changer!</h3>
+        <p class="Review_Content">I've been ordering from GreenKart for three months now, and it has completely changed how my family eats. The vegetables are unbelievably fresh  the spinach is crisp, the tomatoes taste like sunshine! My kids are even eating their veggies without complaining. Highly recommend
+        </p>
+        <span class="Review_personname">— Priya S., Jubilee Hills</span>
+    </div>
+
+    <div class="Review_Box">
+        <h3 class="Review_Heading">The Flavour is Unmatched</h3>
+        <p class="Review_Content">As someone who loves to cook, the quality of ingredients is everything. GreenKart has been a revelation. The heirloom carrots, the fresh herbs, the artisanal paneer... everything is a class apart. It has elevated my cooking, and I love knowing I'm supporting local producers. This is the real deal.
+        </p>
+        <span class="Review_personname">— Anjali M., Gachibowli</span>
+    </div>
+</div>
+
+<div id="Second_Row">
+        <div class="Review_Box">
+        <h3 class="Review_Heading">Shopping with a Conscience</h3>
+        <p class="Review_Content">"What I love most about GreenKart isn't just the amazing produce, but the story behind it. Reading about the farmers we're supporting makes every purchase feel meaningful. It's more than just groceries; it's an investment in our community. Thank you for creating this platform."
+        </p>
+        <span class="Review_personname">— Sameer Khan, Banjara Hills</span>
+        </div>
+
+        <div class="Review_Box">
+        <h3 class="Review_Heading">Finally, Produce I Can Trust</h3>
+        <p class="Review_Content">"I was so tired of waxy, tasteless apples from the supermarket. I gave GreenKart a try, and I'm never going back. The fruits and vegetables are clean, fresh, and full of life. You can genuinely taste the difference when food is grown with care and without unnecessary chemicals."
+        </p>
+        <span class="Review_personname">— Dr. Vikram Reddy, Kondapur</span>
+        </div>
+
+</div>
+
+<div id="Third_Row">
+        <div class="Review_Box">
+        <h3 class="Review_Heading">Great Quality, Worth the Price</h3>
+        <p class="Review_Content">"The produce from GreenKart is definitely premium quality and fresher than anywhere else. It might be slightly more expensive than the local market for some items, but the taste and the fact that it lasts so much longer in the fridge make it absolutely worth it. You get what you pay for!"
+        </p>
+        <span class="Review_personname">— Swathi G., Madhapur</span>
+        </div>
+
+        <div class="Review_Box">
+        <h3 class="Review_Heading">A Blessing for Our Family</h3>
+        <p class="Review_Content">"As senior citizens, going out for grocery shopping can be difficult. GreenKart has been a true blessing. The delivery is always on time, the staff is courteous, and the quality of the food is consistently excellent. We particularly love the fresh-ground spices."
+        </p>
+        <span class="Review_personname">— Mr. & Mrs. Rao, Secunderabad</span>
+        </div>
+
+</div>
+
+<div id="Forth_Row">
+        <div class="Review_Box">
+        <h3 class="Review_Heading">My First Order Was Incredible!</h3>
+        <p class="Review_Content">"Just received my first order, and I had to write a review immediately. I'm blown away! The packaging was eco-friendly, and everything inside was pristine. I made a simple salad for dinner, and it was the best salad I've ever had, all thanks to the fresh ingredients. I'm a customer for life."
+        </p>
+        <span class="Review_personname">— Aditya Varma, HITEC City</span>
+        </div>
+    
+        <div class="Review_Box">
+        <h3 class="Review_Heading">More Variety Would Be Welcome</h3>
+        <p class="Review_Content">"I absolutely love the quality and mission of GreenKart. The freshness is top-notch. My only suggestion would be to add a wider variety of exotic vegetables and fruits. Otherwise, the service is perfect."
+        </p>
+        <span class="Review_personname">— Pooja K., Jubilee Hills</span>
+        </div>
+
+</div>
+
+    <div class="footer">
+        <h4>All Rights Reserved @2025</h4>
+        <h3>GreenKart Team</h3>
+    </div>
+</body>
+
+</html>

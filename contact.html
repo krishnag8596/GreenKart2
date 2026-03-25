@@ -1,0 +1,146 @@
+<html>
+
+<head>
+    <title>
+        Contact Us
+    </title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        #Navigation_Bar {
+            background-color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            height: 80px;
+
+            top: 0;
+            z-index: 1000;
+        }
+
+        #Brand_Logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 800;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        #Navigation_Bar_Links {
+            display: flex;
+
+        }
+
+        .Link {
+            margin-left: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: black;
+            padding: 10px;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .Link:hover {
+            color: #4CAF50;
+        }
+
+        .Link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: #4CAF50;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .Link:hover::after {
+            width: 100%;
+        }
+
+        #Main_Heading {
+            text-align: center;
+            font-size: 45px;
+            font-weight: 600;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        #Box1 {
+            padding: 45px;
+            background-color: white;
+            margin-left: 500px;
+            width: 450px;
+            text-align: center;
+            font-size: 20px;
+            box-shadow: 2px 2px 5px 1px black;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            margin-top: 100px;
+        }
+
+        #Map {
+            align-items: center;
+            margin-top: 100px;
+            margin-left: 250px;
+            height: 700px;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="Navigation_Bar">
+        <div id="Navigation_Bar_Links">
+            <a class="Link"
+                href="http://127.0.0.1:3000/main.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">Home</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/product.html?serverWindowId=216048ae-bc0c-47ad-852a-810b862f3652">Our
+                Products</a>
+            <a class="Link" href="http://127.0.0.1:3000/customer.html">Customer Reviews</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/about.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">About Us</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/request.html?serverWindowId=216048ae-bc0c-47ad-852a-810b862f3652">Request a
+                Product</a>
+        </div>
+        <a href="" id="Brand_Logo">GreenKart</a>
+
+    </nav>
+
+    <h3 id="Main_Heading">📞 Contact Us</h3>
+
+    <div id="Box1">
+        <span> <b>Email : </b>contact@greenkart.com</span>
+        <br>
+        <br>
+        <span><b>Mobile : </b> 1234567890</span>
+        <br>
+        <br>
+        <span><b> Address : </b> Hyderabad</span>
+    </div>
+
+    <div>
+        <img id="Map" src="Images\Map.jpg" </div>
+
+        <footer class="footer">
+            <p>&copy; 2025 GreenKart. All Rights Reserved.</p>
+        </footer>
+
+</body>
+
+</html>

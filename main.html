@@ -1,0 +1,307 @@
+<html>
+
+<head>
+    <title>
+        GreenKart
+    </title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        #Navigation_Bar {
+            background-color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            height: 80px;
+
+            top: 0;
+            z-index: 1000;
+        }
+
+        #Brand_Logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 800;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        #Navigation_Bar_Links {
+            display: flex;
+
+        }
+
+        .Link {
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: black;
+            padding: 10px;
+            position: relative;
+            /* For the underline effect */
+            transition: color 0.3s;
+        }
+
+        .Link:hover {
+            color: #4CAF50;
+        }
+
+        /* Underline animation on hover */
+        .Link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: #4CAF50;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .Link:hover::after {
+            width: 100%;
+        }
+
+        #Sale_Banner {
+            background-color: #FFC107;
+            color: #584104;
+            padding: 10px 0;
+        }
+
+        #Main {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 70vh;
+            background-image: url(https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1974&auto=format&fit=crop);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-color: rgba(0, 0, 0, 0.4);
+            /* dark overlay */
+            background-blend-mode: darken;
+            /* blend dark overlay with image */
+            color: #f9f9f9;
+        }
+
+        #Main_Heading {
+            color: #f9f9f9;
+            font-size: 45px;
+        }
+
+        #Main_Heading_Tagline {
+            color: #f9f9f9;
+            font-weight: 700;
+            margin-left: 50px;
+            font-size: 25px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            margin-top: 40px;
+        }
+
+        #Button1 {
+            margin-left: 150px;
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 15px;
+            background-color: #FFC107;
+            font-weight: 900;
+            background: hover 1s;
+
+        }
+
+        #Button1:hover {
+            background-color: #aaa;
+            text-decoration: underline;
+        }
+
+        .product_box {
+            background-color: white;
+            border-radius: 15px;
+            margin-left: 70px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            position: relative;
+            width: 300px;
+            height: 450px;
+            /* For the overlay */
+            overflow: hidden;
+            /* Hides parts of overlay that go outside */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product_box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .product_img {
+            width: 300px;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+
+        }
+
+        .product_heading {
+            text-align: center;
+            font-size: 18px;
+
+
+        }
+
+        .Add_To_Cart {
+            text-align: center;
+            margin-left: 100px;
+            background-color: blue;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 25px;
+        }
+
+        #Popular_Items {
+            display: flex;
+            margin-top: 50px;
+        }
+
+        #Popular_Heading {
+            text-align: center;
+            margin-top: 45px;
+        }
+        #Logout{
+            padding: 10px;
+            margin-left: 15px;
+            background-color: blue;
+            color: white;
+            border-radius: 25px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <nav id="Navigation_Bar">
+        <a href="" id="Brand_Logo">GreenKart</a>
+
+        <div id="Navigation_Bar_Links">
+            <a class="Link" href="http://127.0.0.1:3000/product.html">Our Products</a>
+            <a class="Link" href="http://127.0.0.1:3000/customer.html">Customer Reviews</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/about.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">About Us</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/contact.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Contact
+                Us</a>
+            <a class="Link"
+                href="http://127.0.0.1:3000/request.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Request a
+                Product</a>
+                <button id="Logout" type="Button" onclick=Logout()>Logout</button>
+        </div>
+
+    </nav>
+
+    <div id="Sale_Banner">
+        <marquee>
+            <div id="Sale_Text">
+                <span>Sale is Live! Get up to 50% off on fresh produce!&nbsp;&nbsp;&nbsp;</span>
+                <span>Sale is Live! Get up to 50% off on fresh produce!&nbsp;&nbsp;&nbsp;</span>
+            </div>
+        </marquee>
+    </div>
+
+    <div id="Main">
+        <div id="Main_Content">
+            <h1 id="Main_Heading">Freshness Delivered</h1>
+            <span id="Main_Heading_Tagline"> Directly To Your Doorsteps</span>
+            <br>
+            <button id="Button1" type="button" onclick=Shop()>Shop Now </button>
+
+        </div>
+
+
+    </div>
+
+    
+    <h2 id="Popular_Heading">Our Hotselling Products</h2>
+
+    <div id="Popular_Items">        
+        <div class="product_box">
+
+            <img class="product_img"
+                src="https://media.istockphoto.com/id/183803376/photo/mixed-nuts-and-dried-fruits.jpg?s=612x612&w=0&k=20&c=C7BlDHRlNQMTCMrAWcCg59PaA18bAuGXVcU0estWhGY=">
+
+            <h4 class="product_heading"> Robust <br>Dry-Fruits</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://im.pluckk.in/unsafe/1920x0/uploads/30300-2.png">
+
+            <h4 class="product_heading"> Juicy Mahabaleshwar Strawberries</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFR1BUNbMIJRmhtew3CFJKczqXY0q7pnXdQA&s">
+            <h4 class="product_heading"> Hand-picked<br>   Organic Tomatoes</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://media.istockphoto.com/id/522735736/photo/chocolate-background.jpg?s=612x612&w=0&k=20&c=fmBbjHi5zXpcbzAQWGy3xtPgcIJkc7eHXjZiYsi396A=">
+            <h4 class="product_heading"> Imported dark<br>Chocolates</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    <footer class="footer">
+        <p>&copy; 2025 GreenKart. All Rights Reserved.</p>
+    </footer>
+
+
+
+    <script>
+        function Logout(){
+            alert("Logged Out ");
+            window.location.href="http://127.0.0.1:3000/login.html?serverWindowId=216916a8-aee9-45cc-b26c-0fb6fc964613"
+        }
+        function Shop() {
+            window.location.href = "http://127.0.0.1:3000/product.html?serverWindowId=b078653e-8d9e-4bfa-8c29-9b56622b6976";
+        }
+        function AddtoCart(){
+            alert("Product Added to Cart , Happy Shopping !");
+        }
+    </script>
+</body>
+
+</html>

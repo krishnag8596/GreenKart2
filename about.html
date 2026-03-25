@@ -1,0 +1,328 @@
+<html>
+
+<head>
+    <title> About Us : GreenKart</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f9fafb;
+
+        }
+
+        #Navigation_Bar {
+            background-color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            height: 80px;
+
+            top: 0;
+            z-index: 1000;
+        }
+
+        #Brand_Logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 800;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        #Navigation_Bar_Links {
+            display: flex;
+
+        }
+
+        .Link {
+            margin-left: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: black;
+            padding: 10px;
+            position: relative;
+            /* For the underline effect */
+            transition: color 0.3s;
+        }
+
+        .Link:hover {
+            color: #4CAF50;
+        }
+
+        /* Underline animation on hover */
+        .Link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: #4CAF50;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .Link:hover::after {
+            width: 100%;
+        }
+
+        #Main_Heading {
+            text-align: center;
+            font-size: 45px;
+            color: #22223b;
+
+        }
+
+        .content-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        
+        }
+
+        .Info_Box {
+            background-color: white;
+            margin-bottom: 40px;
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: v0 10px 25px rgba(42, 157, 143, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .Info_Box:hover {
+            transform: translateY(-5px);
+        }
+
+        .Box_Heading {
+            color: #2a9d8f;
+            font-weight: 800;
+            font-size: 2.2rem;
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            margin-bottom: 30px;
+            line-height: 1.3;
+        }
+
+        .Content {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #4a5568;
+            text-align: justify;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="Navigation_Bar">
+        <div id="Navigation_Bar_Links">
+            <a class="Link" href="http://127.0.0.1:3000/main.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">Home</a>
+            <a class="Link" href="http://127.0.0.1:3000/product.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">Our Products</a>
+            <a class="Link" href="http://127.0.0.1:3000/customer.html">Customer Reviews</a>
+            <a class="Link" href="http://127.0.0.1:3000/contact.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Contact Us</a>
+            <a class="Link" href="http://127.0.0.1:3000/request.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Request a Product</a>
+        </div>
+        <a href="" id="Brand_Logo">GreenKart</a>
+
+    </nav>
+
+    <h3 id="Main_Heading">About Us : GreenKart</h3>
+    <div class="content-container">
+
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">Our Story: GreenKart</h2>
+            <p class="Content">
+                Welcome to GreenKart, where we are more than just a grocery delivery service; we are a movement. A
+                movement to bring you closer to the source of your food, to champion the dedicated hands that cultivate
+                it, and to rediscover the unparalleled taste of real, farm-fresh goodness.
+                <br><br>
+                Our journey began with a simple, yet profound, question: In a world of overflowing supermarket shelves,
+                why has it become so difficult to find food that truly tastes alive? Why is produce often tired from
+                long journeys, sitting in warehouses for weeks, losing its vital nutrients and flavour by the time it
+                reaches our kitchens? We saw a disconnect—a vast gap between the passionate farmers tending to their
+                land and the families eager for healthy, delicious meals.
+                <br><br>
+                The conventional food supply chain is a long and winding road. It's a system where farmers often receive
+                a fraction of the price you pay, where small, local shop owners struggle to compete with large chains,
+                and where the "fresh" food you buy might be anything but.
+                <br><br>
+                We knew there had to be a better way. A way that was fairer to the producers, healthier for the
+                consumers, and kinder to our planet. And so, GreenKart was born—not in a boardroom, but from
+                conversations in sun-drenched fields and bustling local markets. It was born from a desire to build a
+                bridge, a direct path from the farm to your fork, from the local artisan to your pantry.
+            </p>
+        </div>
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">Our Mission: To Deliver Unmatched Freshness and Empower Local Communities</h2>
+            <p class="Content">
+                At <b>GreenKart</b>, our mission is threefold, woven into the very fabric of our operations:
+                <br><br>
+                <b>For Our Customers:</b> To provide access to the freshest, highest-quality groceries imaginable. We
+                believe that everyone deserves to experience the vibrant taste and nutritional benefits of food that is
+                harvested at its peak and delivered with care.
+                <br><br>
+                <b>For Our Partners:</b> To create a transparent, equitable, and sustainable marketplace for farmers and
+                small shop owners. We are committed to ensuring they receive fair compensation for their hard work and
+                dedication, empowering them to thrive and continue their invaluable craft.
+                <br><br>
+                <b>For Our Planet:</b> To build a more sustainable food system by drastically reducing food miles,
+                minimizing waste, and promoting agricultural practices that nurture the earth.
+                <br><br>
+                Our vision is to cultivate a community where every meal is a celebration of quality, integrity, and
+                connection. We dream of a future where choosing your groceries means casting a vote for a healthier,
+                more just, and more delicious world.
+            </p>
+        </div>
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">Our Core Values: The Principles That Guide Us</h2>
+            <p class="Content">
+                Everything we do at GreenKart is guided by a set of unwavering values. They are our compass, ensuring we
+                stay true to our mission as we grow.
+                <br><br>
+                <b>Transparency:</b> We believe you have the right to know where your food comes from. We provide clear
+                information about the farms and producers we partner with, so you can trust the journey of every item
+                from the soil to your spoon.
+                <br><br>
+                <b>Quality Above All:</b> We are obsessed with quality. Our team personally vets every partner and
+                establishes rigorous standards for freshness, taste, and production methods. If we wouldn't be proud to
+                serve it to our own families, we won't sell it.
+                <br><br>
+                <b>Community Focus:</b> We are more than a business; we are a community hub. We actively foster
+                relationships between our customers and our producers, creating a network of people who care deeply
+                about good food and local economies.
+                <br><br>
+                <b>Fairness and Integrity:</b> We operate on a foundation of respect. This means fair pricing for our
+                farmers, honest communication with our customers, and ethical business practices in every interaction.
+                We are here to build lasting relationships, not just to make a sale.
+                <br><br>
+                <b>Sustainability:</b> We are stewards of the environment. From promoting sustainable farming techniques
+                to using eco-friendly packaging and optimizing our delivery routes to reduce our carbon footprint, we
+                are committed to making a positive environmental impact.
+            </p>
+        </div>
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">Meet Our Partners: The Heart and Soul of GreenKart</h2>
+            <p class="Content">
+                The true heroes of the GreenKart story are our partners—the dedicated farmers and talented local
+                artisans who pour their hearts into their work. We don't just buy from them; we partner with them. We
+                listen to their stories, learn from their expertise, and share their passion.
+                <br><br>
+                <b>The Farmers: Guardians of the Land</b>
+                <br><br>
+                Imagine waking at dawn, not to the sound of an alarm clock, but to the chorus of nature. This is the
+                reality for farmers like Mr. Rajesh, a third-generation vegetable grower whose family has been farming
+                the same plot of land for over 70 years. Before GreenKart, Mr. Rajesh would sell his beautiful,
+                pesticide-free produce to a series of middlemen. By the time his tomatoes reached the city, days had
+                passed, and the price he received was barely enough to cover his costs, let alone support his family and
+                reinvest in his farm.
+                <br><br>
+                Our partnership changed that. Today, when you order tomatoes from GreenKart, they are often picked from
+                Mr. Rajesh's vines that very morning. We pay him a price that reflects the true value of his labor and
+                the exceptional quality of his produce. This fair compensation allows him to practice sustainable
+                agriculture, avoid harmful chemicals, and plan for the future. He is not just a supplier to us; he is a
+                respected partner whose wisdom helps us understand the rhythms of the seasons. When you taste the
+                sweetness of a GreenKart tomato, you are tasting his family's legacy and our shared commitment to
+                excellence.
+                <br><br>
+                <b>The Local Shop Owners & Artisans: Keepers of Tradition</b>
+                <br><br>
+                In the heart of the city are hidden gems: small, family-run shops and kitchens that create magic. Think
+                of Sunita's Spices, a small business that has been hand-roasting and grinding spice blends for decades
+                using a secret family recipe. Or "The Bread Basket," a tiny bakery crafting artisanal sourdough with
+                locally sourced grains.
+                <br><br>
+                These small businesses are the cultural and culinary backbone of our community, yet they often struggle
+                for visibility in a market dominated by big brands. GreenKart provides them with a platform to reach a
+                wider audience of appreciative customers. We help them with packaging, logistics, and marketing,
+                allowing them to focus on what they do best: creating exceptional products with love. By choosing
+                Sunita's fragrant garam masala or a loaf from The Bread Basket, you are not just buying a product. You
+                are preserving a tradition, supporting a local family, and keeping the unique flavours of our community
+                alive and well.
+            </p>
+        </div>
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">The GreenKart Difference: Why Choose Us?</h2>
+            <p class="Content">
+                We know you have choices when it comes to your groceries. Here's what makes the GreenKart experience
+                truly different:
+                <br><br>
+                <b>Unrivaled Freshness:</b> Our "farm-to-table" model is not a marketing slogan; it's our operational
+                reality. We have the shortest supply chain in the business. This means your produce is harvested to
+                order, retaining its peak flavour, texture, and nutritional value. The difference is something you can
+                taste.
+                <br><br>
+                <b>Complete Traceability:</b> Scan a QR code on our packaging and trace your food back to its source.
+                See the farm where your spinach was grown or meet the artisan who made your cheese. This is the ultimate
+                in food transparency and peace of mind.
+                <br><br>
+                <b>Direct Support for Local Economies:</b> Every purchase you make on GreenKart has a direct, positive
+                impact. A significant portion of your money goes directly to the local farmers and small businesses in
+                your community, helping them to prosper and grow.
+                <br><br>
+                <b>Curated Selection of the Best:</b> We don't aim to offer everything; we aim to offer the best of
+                everything. Our team curates our selection based on seasonality, quality, and the stories of our
+                producers. You'll find unique local specialties alongside your everyday essentials.
+                <br><br>
+                <b>Health and Wellness:</b> By eliminating long storage times and promoting sustainable farming, we
+                ensure the food you eat is as clean, pure, and nutrient-dense as possible. It's food that not only
+                tastes good but makes you feel good.
+                <br><br>
+                <b>Convenience Without Compromise:</b> We believe you shouldn't have to choose between convenience and
+                quality. Our user-friendly platform and reliable delivery service bring the farmer's market directly to
+                your doorstep, saving you time without sacrificing your standards.
+            </p>
+        </div>
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">Our Commitment to a Sustainable Future</h2>
+            <p class="Content">
+                Our responsibility extends beyond our customers and partners to the planet we all share. Sustainability
+                is at the core of our model. By sourcing locally, we dramatically reduce "food miles"—the distance food
+                travels from where it's grown to where it's eaten. This significantly lowers the carbon footprint of
+                your groceries.
+                <br><br>
+                We also work tirelessly to combat food waste. Our direct-sourcing model means we don't have large
+                warehouses full of perishable goods. We source based on demand, ensuring that almost everything that is
+                harvested is consumed. Furthermore, we are constantly innovating our packaging to be as eco-friendly as
+                possible, using recyclable, compostable, and reusable materials wherever we can.
+            </p>
+        </div>
+
+        <div class="Info_Box">
+            <h2 class="Box_Heading">Join the GreenKart Family</h2>
+            <p class="Content">
+                GreenKart is more than a place to shop. It's a community of people—farmers, artisans, and customers like
+                you—who are passionate about real food and positive change. When you place an order with us, you are
+                becoming part of this story. You are investing in a food system that is more transparent, sustainable,
+                and delicious for everyone.
+                <br><br>
+                We invite you to explore our offerings, read the stories of our amazing partners, and taste the
+                difference for yourself. Let's get back to the roots of good food, together.
+                <br><br>
+                <b>Thank you for believing in a fresher future.
+                    <br>
+                    - The GreenKart Team</b>
+            </p>
+        </div>
+    </div>
+
+<footer class="footer">
+        <p>&copy; 2025 GreenKart. All Rights Reserved.</p>
+</footer>
+
+</body>
+
+</html>

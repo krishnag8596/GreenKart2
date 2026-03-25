@@ -1,0 +1,334 @@
+<html>
+
+<head>
+
+    <title>Our Products</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        #Navigation_Bar {
+            background-color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            height: 80px;
+
+            top: 0;
+            z-index: 1000;
+        }
+
+        #Brand_Logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 800;
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        #Navigation_Bar_Links {
+            display: flex;
+
+        }
+
+        .Link {
+            margin-left: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: black;
+            padding: 10px;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .Link:hover {
+            color: #4CAF50;
+        }
+
+        .Link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: #4CAF50;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .Link:hover::after {
+            width: 100%;
+        }
+
+        #Heading {
+            text-align: center;
+            font-size: 45px;
+            font-weight: 600;
+            color: white;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .product_box {
+            background-color: white;
+            border-radius: 15px;
+            margin-left: 50px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            position: relative;
+            width: 300px;
+            height: 450px;
+            /* For the overlay */
+            overflow: hidden;
+            /* Hides parts of overlay that go outside */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product_box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .product_img {
+            width: 300px;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+
+        }
+
+        .product_heading {
+            text-align: center;
+            font-size: 18px;
+
+
+        }
+
+        .Add_To_Cart {
+            text-align: center;
+            margin-left: 100px;
+            background-color: blue;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 25px;
+        }
+
+        #first_row {
+            display: flex;
+        }
+        #Second_row{
+            display: flex;
+            margin-top: 40px;
+        }
+        #Third_row{
+            display: flex;
+            margin-top: 40px;
+        }
+        #Forth_row{
+            display: flex;
+            margin-top: 40px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #aaa;
+            margin-top: 40px;
+        }
+        #Heading_Box{
+            background-image: url(https://t3.ftcdn.net/jpg/03/35/61/78/360_F_335617818_D6XfmNhtCyDRTOvK9GXFkNYs3nyLKvfO.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-blend-mode: darken;
+            background-color: rgba(0, 0, 0, 0.4);
+ 
+            
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav id="Navigation_Bar">
+        <div id="Navigation_Bar_Links">
+            <a class="Link" href="http://127.0.0.1:3000/main.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">Home</a>
+            <a class="Link" href="http://127.0.0.1:3000/customer.html">Customer Reviews</a>
+            <a class="Link" href="http://127.0.0.1:3000/about.html?serverWindowId=cbee405b-43b5-4206-8617-318f84d64baf">About Us</a>
+            <a class="Link" href="http://127.0.0.1:3000/contact.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Contact Us</a>
+            <a class="Link" href="http://127.0.0.1:3000/request.html?serverWindowId=bac56408-dee0-458b-be34-9288adc6c121">Request a Product</a>
+        </div>
+        <a href="" id="Brand_Logo">GreenKart</a>
+
+    </nav>
+
+    <div id="Heading_Box">
+        <h1 id="Heading">Our Collection</h1>
+    </div>
+
+<div id="First_row">
+        <div class="product_box">
+
+            <img class="product_img"
+                src="https://www.euroschoolindia.com/blogs/wp-content/uploads/2023/04/ways-to-eat-more-fruit.jpg">
+
+            <h4 class="product_heading"> Fruits</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://cdn.britannica.com/17/196817-159-9E487F15/vegetables.jpg">
+
+            <h4 class="product_heading"> Vegetables</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://www.shutterstock.com/image-vector/tall-glass-milk-carton-box-600nw-2017090295.jpg">
+            <h4 class="product_heading"> Milk</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://cdn.britannica.com/27/122027-050-EAA86783/Butter.jpg">
+            <h4 class="product_heading"> Butter</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+        
+        
+        
+        
+</div>
+
+<div id="Second_row">
+
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOV0h8ngl5wQ3wftaOJAzaKTAwdbrp4UM6gg&s">
+            <h4 class="product_heading"> Oil</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://partenopedallas.com/wp-content/uploads/2024/07/Scorpp-2.jpg">
+            <h4 class="product_heading"> Breads</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://www.canr.msu.edu/outreach/uploads/images/salt-6728600_1280.jpg?language_id=1">
+            <h4 class="product_heading"> Salt</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+        <div class="product_box">
+
+            <img class="product_img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU5jQmu8r_dyaZJCFl-uFJfYIvW5iEv_OVqA&s"> <h4 class="product_heading">Sugar</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+
+
+
+</div>
+<div id="Third_row">
+
+
+
+
+    
+        <div class="product_box">
+
+            <img class="product_img" src="https://cdn.mos.cms.futurecdn.net/WG4TrmvjauqXya29tStNAm.jpg"> <h4 class="product_heading">Soaps</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+
+            <div class="product_box">
+
+            <img class="product_img" src="https://images.everydayhealth.com/images/diet-nutrition/alternative-flours-to-try-in-homemade-baked-goods-alt-1440x810.jpg?sfvrsn=a7fa6378_5"> <h4 class="product_heading">Flours</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+            </div>
+
+
+            <div class="product_box">
+
+            <img class="product_img" src="https://hillmark.in/wp-content/uploads/2022/04/black-tea-1.jpg"> <h4 class="product_heading">Tea</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+            </div>
+
+            <div class="product_box">
+
+            <img class="product_img" src="https://static.toiimg.com/thumb/msid-113827461,width-1280,height-720,resizemode-4/113827461.jpg">
+            <h4 class="product_heading">Coffee</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+            </div>
+
+</div>
+
+<div id="Forth_row">
+
+            <div class="product_box">
+            <img class="product_img" src="https://5.imimg.com/data5/SELLER/Default/2020/10/FP/GL/OA/521830/soft-drinks.jpg">
+            <h4 class="product_heading">Soft Drinks</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+            <div class="product_box">
+            <img class="product_img" src="https://neevsoaps.com/cdn/shop/products/12-1536x1024.jpg?v=1642439392">
+            <h4 class="product_heading">Pooja Needs</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+            <div class="product_box">
+            <img class="product_img" src="https://5.imimg.com/data5/SELLER/Default/2022/10/NK/DL/UX/1651149/household-cleaning-products-formulation-consulting.jpeg">
+            <h4 class="product_heading">Home Cleaners</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+
+        </div>
+
+            <div class="product_box">
+            <img class="product_img" src="https://www.meijer.com/content/dam/meijer/digital/web-and-graphics/2022/household-essentials/site-assets/D-Laundry-Bundles-Tile1-20221211-1x1.jpg">
+            <h4 class="product_heading">Laundry Care</h4>
+            <button class="Add_To_Cart" type="button" onclick=AddtoCart()>Add to Cart</button>
+            </div>
+
+</div>
+
+<footer class="footer">
+        <p>&copy; 2025 GreenKart. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function AddtoCart(){
+        alert("Product Added To Cart");
+        window.location.href="";
+    }
+</script>
+</body>
+
+</html>

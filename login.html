@@ -1,0 +1,107 @@
+<html>
+
+<head>
+    <title>Login Page</title>
+    <style>
+        body {
+            align-items: center;
+            display: flex;
+            justify-items: center;
+            height: 100vh;
+            margin: 0;
+            justify-content: center;
+        }
+
+        #Login_Box {
+            padding: 50px;
+            width: 350px;
+            box-shadow: 8px 5px 30px 15px;
+            border-radius: 20px;
+            text-align: center;
+            background-color: white
+        }
+
+        #Username {
+            padding: 20px;
+            width: 100%;
+            border-radius: 25px;
+            height: 20px;
+            border: 3px solid black;
+        }
+
+        #password {
+            padding: 20px;
+            width: 100%;
+            border-radius: 25px;
+            height: 20px;
+            border: 3px solid black;
+        }
+
+        #Submit {
+            width: 100%;
+            padding: 14px;
+            background-color: blue;
+            border: none;
+            border-radius: 68px;
+            color: white;
+            font-size: 1.1em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+
+        #Submit:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(26, 90, 205, 0.9);
+        }
+
+
+        #Heading {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+
+<body
+    background="https://thumbs.dreamstime.com/z/eco-seamless-pattern-reusable-zero-waste-elements-shopping-bag-organic-food-environment-saving-kitchen-hygiene-signs-neoteric-269131515.jpg">
+    <section id="Login_Box">
+        <span id="Heading"> Welcome To GreenKart </span>
+        <br>
+        <br>
+        <input id="Username" type="text" placeholder="Username">
+        <br>
+        <br>
+        <input id="password" type="password" placeholder="Password">
+        <br>
+        <br>
+        <button id="Submit" type="button" onclick="Login_Valid()">Submit</button>
+    </section>
+
+    <script>
+        // These are your correct credentials
+        var Valid_Username = "Krishna";
+        var Valid_Password = "020";
+
+        function Login_Valid() {
+
+            var User_Username = document.getElementById("Username").value;
+            var User_Password = document.getElementById("password").value;
+
+            if (Valid_Username == User_Username) {
+                if (Valid_Password == User_Password) {
+                    alert("Login Successful!");
+                    window.location.href = "http://127.0.0.1:3000/intro.html?serverWindowId=ec6a3130-7cc1-4380-8a00-1d989f4d9d11";
+                }else{
+                    alert("Incorrect Password! or Username ");}
+                }
+             else {
+                alert("Incorrect Username! or Password");
+            }
+        }
+    </script>
+</body>
+
+</html>
